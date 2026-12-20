@@ -72,6 +72,9 @@ Official questions on the go with basic performance tracking.
 ### [Magoosh GMAT Flashcards](https://magoosh.com/gmat/gmat-flashcards/)
 Quant, Verbal, and vocabulary flashcards.
 
+### [WordFlippin GMAT vocabulary](https://www.wordflippin.ai/lists/gmat-vocabulary)
+GMAT words with meanings and example sentences, plus flashcards with spaced review (free tier; paid plan for all features).
+
 ---
 
 ## Free GMAT Strategy Guides & Blogs
